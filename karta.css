@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+body {
+  background-color: #f2f4f8;
+  /* nebo */
+  background-image: url("pozadi.jpg");
+  background-size: cover;
+}
+
+h1{
+    color:#2f5d8a;
+    font-size: 40px;
+    font-family: "Playfair Display", serif;
+    text-align: center
+}
+.text{
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    text-align: center
+}
+.obr{border-radius: 30px;
+   overflow:hidden;
+   width:100%
+}
+
+
+.tlacitko{
+    display: flex;
+    border-radius: 20px;
+    overflow:hidden;
+    text-decoration:none;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    background-color:#2f5d8a;
+    font-size: 25px;
+    justify-content: center;
+    overflow: hidden;
+}
+
+
+.box {
+   border-radius: 40px;
+   overflow:hidden;
+   width: 350px;
+   height: 575px;
+   padding: 15px;
+   margin: auto;
+   box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+   justify-content: center;
+   background-color: white;
+}
